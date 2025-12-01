@@ -1,0 +1,16 @@
+# Algorithm Hyperparameters
+
+# Base Policy (Diffusion)
+base_policy:
+  action_dim: 9 # 7 (arm) + 2 (gripper)
+  obs_horizon: 2
+  pred_horizon: 16
+  action_horizon: 8
+
+# Residual Policy (SAC)
+residual_policy:
+  hidden_dim: 256
+  learning_rate: 3e-4
+  gamma: 0.99
+  alpha: 0.2    # Entropy coefficient
+  res_scale: 0.1 # Scaling factor for residual actions

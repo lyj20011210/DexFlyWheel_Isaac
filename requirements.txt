@@ -1,0 +1,6 @@
+hydra-core
+torch
+numpy
+h5py
+tqdm
+# Note: omni.isaac.core is provided by the Isaac Sim python environment

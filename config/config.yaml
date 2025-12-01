@@ -1,0 +1,16 @@
+defaults:
+  - env: env
+  - algos: algos
+  - _self_
+
+project_name: "DexFlyWheel_Isaac"
+output_dir: "./outputs"
+seed: 42
+
+# Flywheel Settings
+iteration: 0  # 0 for Warmup, 1+ for Flywheel
+num_iterations: 3
+trajectories_per_iter: [20, 100, 500] 
+
+# Task Settings
+task_name: "Grasp" # Options: Grasp, Pour, Lift, Handover
